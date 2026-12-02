@@ -1,0 +1,16 @@
+{
+ "version": "1.1.1",
+ "fecha": "2026-12-02",
+ "novedades": [
+  "Las actualizaciones ya están activadas: la app busca versiones nuevas en Netlify y en GitHub.",
+  "Si un sitio no responde, usa el otro automáticamente.",
+  "En Ajustes se ve el estado de cada fuente de actualizaciones."
+ ],
+ "minima": "1.0.0",
+ "paquete": {
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.1.1.zip",
+  "sha256": "48c9bcf843857686bed64969233e933e6ffe1739ed82317e289fc2a735530771",
+  "tamano": 117400
+ },
+ "firma": "dh0S6Yc2pLZrvLaTzw4dxP2U63ojCvqnresiHpZLiiMG5jaFvJo1bw+RbsdJoKdJvQ3IJS/+yvG4H/AeddnNDw=="
+}
