@@ -1,16 +1,19 @@
 {
- "version": "1.1.3",
+ "version": "1.2.0",
  "fecha": "2026-12-02",
  "novedades": [
-  "Nuevo logo de ClipMaster Live.",
-  "Accesos directos «ClipMaster Live» con el logo en el escritorio y el menú Inicio (se pueden anclar a la barra de tareas).",
-  "El panel y el editor muestran el logo en la pestaña del navegador y en el celular."
+  "Nuevo botón 📤 Compartir en cada clip: publica directo en YouTube Shorts, Instagram Reels y Facebook Reels, y manda el video a TikTok como borrador.",
+  "Nueva sección ⚙️ Ajustes → Redes sociales para conectar tus cuentas (con los pasos de cada red).",
+  "Compartir a mano: baja el video, copia el texto y abre la página de subida de cada red con un clic.",
+  "Cada clip muestra si ya se descargó (y cuántas veces) y en qué redes se publicó, con la fecha; también en el editor.",
+  "Aviso antes de descargar o publicar otra vez un clip que ya bajaste o subiste, para no duplicarlo.",
+  "Notificaciones en el panel cuando termina una publicación (o si falla)."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.1.3.zip",
-  "sha256": "ea4cfd83a9807cfc99b48f299618d685c3dd772265750357ad2bb748ae13e346",
-  "tamano": 341595
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.0.zip",
+  "sha256": "f88512fd958644c6c5da2aa63772b2b66cf2a6c9553d159b345b4c8c442ea50a",
+  "tamano": 368266
  },
- "firma": "gY4OTmHTy0DvqPChaRLQ4kX7hr+TRXKwdPNcozubHiZbaAYOG7TrxF6IvbBoAg629s3PPiFpFjtmE3WU99CSBA=="
+ "firma": "igOHTvpfERqPGFs7YE6o3o7IupEIOEdAO5xck+D4jrYzHOpM0SN0zwG5xN8CEFp1ObpX/Sc//oEEii2L4xjVCw=="
 }
