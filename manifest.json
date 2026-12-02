@@ -1,16 +1,16 @@
 {
- "version": "1.1.1",
+ "version": "1.1.2",
  "fecha": "2026-12-02",
  "novedades": [
-  "Las actualizaciones ya están activadas: la app busca versiones nuevas en Netlify y en GitHub.",
-  "Si un sitio no responde, usa el otro automáticamente.",
-  "En Ajustes se ve el estado de cada fuente de actualizaciones."
+  "Arreglado: si la app ya estaba abierta, la segunda ventana se quedaba reiniciando sin parar. Ahora te abre el panel que ya está abierto.",
+  "Si otro programa usa el puerto, la app te explica cómo solucionarlo.",
+  "El registro anota cuando borras un live desde el panel."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.1.1.zip",
-  "sha256": "48c9bcf843857686bed64969233e933e6ffe1739ed82317e289fc2a735530771",
-  "tamano": 117400
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.1.2.zip",
+  "sha256": "38d15255ad4467f186784067e8f84c9df827ddfe67dd6ddf87aa8704f2e895e8",
+  "tamano": 118834
  },
- "firma": "dh0S6Yc2pLZrvLaTzw4dxP2U63ojCvqnresiHpZLiiMG5jaFvJo1bw+RbsdJoKdJvQ3IJS/+yvG4H/AeddnNDw=="
+ "firma": "rTCSCJvvT11hLqu/8s/dPDxGJgXQi0aoN+zeC6dcWXyCZDyadoN/xVGW2RaWQ5J5XY6fxK2ZfhrFo/OYv6ejBg=="
 }
