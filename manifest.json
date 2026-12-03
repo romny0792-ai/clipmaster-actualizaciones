@@ -1,17 +1,16 @@
 {
- "version": "1.2.1",
+ "version": "1.2.2",
  "fecha": "2026-12-03",
  "novedades": [
-  "Editor: 6 efectos de zoom nuevos: acercar al empezar, alejar, sacudida en los picos, latido, paneo de lado a lado y documental.",
-  "Editor: 6 filtros de color nuevos: brillante, hora dorada, noche, dramático, pastel y vintage (14 en total).",
-  "Editor: opción de viñeta (oscurecer los bordes), combinable con cualquier filtro.",
-  "Editor: cada texto del video tiene su barra para agrandar o achicar la letra (del 50 % al 200 %)."
+  "Ajustes → Redes sociales: nueva opción «Publicar cada clip solo» en cuanto termina de exportarse, sin pulsar nada.",
+  "Eliges a qué redes (Instagram, Facebook, TikTok como borrador, YouTube) y un score mínimo.",
+  "Nunca sube dos veces el mismo clip a la misma red y no publica los clips descartados. Viene apagada."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.1.zip",
-  "sha256": "6804365681d877ff005a8e0f71e4a8e1dbf114e78c3b5de7b11111550c962e48",
-  "tamano": 371070
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.2.zip",
+  "sha256": "ee14268935d6140eacc0af89684be76f2759f431e2d4cba74d422b1e5d8f0595",
+  "tamano": 372274
  },
- "firma": "Qb9NVIjS8zYkra8RgLSeTJ8kOt2RYVjBdSmAi2hhXmuTjQhZwJGnkPGmROfov7nwSoLQQMwkBUF1bbZzcJFUBg=="
+ "firma": "rx+sjiAu0HHeiqr9pBSTHuaX21Swr0s0NxrwDQyxo/7HtAFcnHMvMOtlXF2ElGp6g/DXqvUKgXo46k5BmRdvCQ=="
 }
