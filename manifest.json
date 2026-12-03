@@ -1,16 +1,18 @@
 {
- "version": "1.2.2",
+ "version": "1.2.3",
  "fecha": "2026-12-03",
  "novedades": [
-  "Ajustes → Redes sociales: nueva opción «Publicar cada clip solo» en cuanto termina de exportarse, sin pulsar nada.",
-  "Eliges a qué redes (Instagram, Facebook, TikTok como borrador, YouTube) y un score mínimo.",
-  "Nunca sube dos veces el mismo clip a la misma red y no publica los clips descartados. Viene apagada."
+  "Editor: el botón rojo ahora es «💾 Guardar edición»: guarda tus cambios al instante sin crear el video, para pasar rápido al siguiente clip (también con Ctrl+S).",
+  "Clips: casilla en cada clip para seleccionar varios, con «Seleccionar todos», aprobar o descartar en lote y «⬇ Descargar seleccionados».",
+  "Clips: nuevo botón «✔ Aprobar todos» y «⬇ Bajar aprobados».",
+  "Al descargar varios clips, los editados se exportan solos primero (con barra de progreso) y el ZIP trae todos los videos sueltos en una sola carpeta, listos para subir.",
+  "Los clips con cambios guardados sin exportar muestran la marca «✏️ editado»."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.2.zip",
-  "sha256": "ee14268935d6140eacc0af89684be76f2759f431e2d4cba74d422b1e5d8f0595",
-  "tamano": 372274
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.3.zip",
+  "sha256": "72ee1fb42970db89812b4b9f6591621c1174237a8709d7d30a9ac60d112a171e",
+  "tamano": 376809
  },
- "firma": "rx+sjiAu0HHeiqr9pBSTHuaX21Swr0s0NxrwDQyxo/7HtAFcnHMvMOtlXF2ElGp6g/DXqvUKgXo46k5BmRdvCQ=="
+ "firma": "XIvqFY7VTMFGCXJa8Ur88kbEziVDx+7vM6Gt3vQDUZFKe6QJ3jnyqp5orK3m1aATvK27BzsoUvKumJ7mOoWKBg=="
 }
