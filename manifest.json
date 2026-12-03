@@ -1,19 +1,17 @@
 {
- "version": "1.2.0",
- "fecha": "2026-12-02",
+ "version": "1.2.1",
+ "fecha": "2026-12-03",
  "novedades": [
-  "Nuevo botón 📤 Compartir en cada clip: publica directo en YouTube Shorts, Instagram Reels y Facebook Reels, y manda el video a TikTok como borrador.",
-  "Nueva sección ⚙️ Ajustes → Redes sociales para conectar tus cuentas (con los pasos de cada red).",
-  "Compartir a mano: baja el video, copia el texto y abre la página de subida de cada red con un clic.",
-  "Cada clip muestra si ya se descargó (y cuántas veces) y en qué redes se publicó, con la fecha; también en el editor.",
-  "Aviso antes de descargar o publicar otra vez un clip que ya bajaste o subiste, para no duplicarlo.",
-  "Notificaciones en el panel cuando termina una publicación (o si falla)."
+  "Editor: 6 efectos de zoom nuevos: acercar al empezar, alejar, sacudida en los picos, latido, paneo de lado a lado y documental.",
+  "Editor: 6 filtros de color nuevos: brillante, hora dorada, noche, dramático, pastel y vintage (14 en total).",
+  "Editor: opción de viñeta (oscurecer los bordes), combinable con cualquier filtro.",
+  "Editor: cada texto del video tiene su barra para agrandar o achicar la letra (del 50 % al 200 %)."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.0.zip",
-  "sha256": "f88512fd958644c6c5da2aa63772b2b66cf2a6c9553d159b345b4c8c442ea50a",
-  "tamano": 368266
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.1.zip",
+  "sha256": "6804365681d877ff005a8e0f71e4a8e1dbf114e78c3b5de7b11111550c962e48",
+  "tamano": 371070
  },
- "firma": "igOHTvpfERqPGFs7YE6o3o7IupEIOEdAO5xck+D4jrYzHOpM0SN0zwG5xN8CEFp1ObpX/Sc//oEEii2L4xjVCw=="
+ "firma": "Qb9NVIjS8zYkra8RgLSeTJ8kOt2RYVjBdSmAi2hhXmuTjQhZwJGnkPGmROfov7nwSoLQQMwkBUF1bbZzcJFUBg=="
 }
