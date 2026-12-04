@@ -1,17 +1,15 @@
 {
- "version": "1.2.4",
+ "version": "1.2.5",
  "fecha": "2026-12-03",
  "novedades": [
-  "Al pulsar «Bajar», «Bajar aprobados» o «Descargar seleccionados» te pregunta dónde guardar: 📁 Archivos o ☁️ Google Drive.",
-  "Archivos: cada video se descarga suelto (.mp4), sin ZIP, sin miniaturas y sin archivo de texto.",
-  "Google Drive: sube solo los videos a la carpeta «ClipMaster Live» de tu Drive, con barra de progreso y aviso al terminar. Se conecta en ⚙️ Ajustes → Redes sociales.",
-  "Los clips guardados en Drive muestran la marca «✓ Drive» con enlace al archivo."
+  "Google Drive y YouTube se conectan en un clic: pulsas «Conectar», eliges tu cuenta de Google y das permiso. Ya no hace falta crear ninguna app ni poner claves.",
+  "En Ajustes → Redes sociales ya no se muestran claves para Google; TikTok y Facebook/Instagram llegarán igual de fácil más adelante."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.4.zip",
-  "sha256": "9545aa1a7eff85d37755652ac39e59ce840f5d1a7b5b094d80ded8bc1a935eb5",
-  "tamano": 381842
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.5.zip",
+  "sha256": "0fee698c4cdf78727e673cf8691697d1c8ff4c89c83c7887b57aea4741d0b8d3",
+  "tamano": 382258
  },
- "firma": "vrJFXRSMcfU/Bn66MXwxM94ZArzENwG5wPWqD1E8JykHjOiQI9BwsYpjQs0iJpsGFIDtIxeUdAprlPNTnNdwCA=="
+ "firma": "4mMzmxz7b6gzCC77VRVdXBpTMl392XCRFCNqxmygjSmHbG4K/XD9HPivXTgloWJziPeUR+v/xuj3kSWfpj8EAg=="
 }
