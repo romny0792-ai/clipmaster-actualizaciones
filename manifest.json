@@ -1,18 +1,17 @@
 {
- "version": "1.2.3",
+ "version": "1.2.4",
  "fecha": "2026-12-03",
  "novedades": [
-  "Editor: el botón rojo ahora es «💾 Guardar edición»: guarda tus cambios al instante sin crear el video, para pasar rápido al siguiente clip (también con Ctrl+S).",
-  "Clips: casilla en cada clip para seleccionar varios, con «Seleccionar todos», aprobar o descartar en lote y «⬇ Descargar seleccionados».",
-  "Clips: nuevo botón «✔ Aprobar todos» y «⬇ Bajar aprobados».",
-  "Al descargar varios clips, los editados se exportan solos primero (con barra de progreso) y el ZIP trae todos los videos sueltos en una sola carpeta, listos para subir.",
-  "Los clips con cambios guardados sin exportar muestran la marca «✏️ editado»."
+  "Al pulsar «Bajar», «Bajar aprobados» o «Descargar seleccionados» te pregunta dónde guardar: 📁 Archivos o ☁️ Google Drive.",
+  "Archivos: cada video se descarga suelto (.mp4), sin ZIP, sin miniaturas y sin archivo de texto.",
+  "Google Drive: sube solo los videos a la carpeta «ClipMaster Live» de tu Drive, con barra de progreso y aviso al terminar. Se conecta en ⚙️ Ajustes → Redes sociales.",
+  "Los clips guardados en Drive muestran la marca «✓ Drive» con enlace al archivo."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.3.zip",
-  "sha256": "72ee1fb42970db89812b4b9f6591621c1174237a8709d7d30a9ac60d112a171e",
-  "tamano": 376809
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.4.zip",
+  "sha256": "9545aa1a7eff85d37755652ac39e59ce840f5d1a7b5b094d80ded8bc1a935eb5",
+  "tamano": 381842
  },
- "firma": "XIvqFY7VTMFGCXJa8Ur88kbEziVDx+7vM6Gt3vQDUZFKe6QJ3jnyqp5orK3m1aATvK27BzsoUvKumJ7mOoWKBg=="
+ "firma": "vrJFXRSMcfU/Bn66MXwxM94ZArzENwG5wPWqD1E8JykHjOiQI9BwsYpjQs0iJpsGFIDtIxeUdAprlPNTnNdwCA=="
 }
