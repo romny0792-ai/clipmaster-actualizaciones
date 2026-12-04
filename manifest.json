@@ -1,15 +1,16 @@
 {
- "version": "1.2.5",
+ "version": "1.2.6",
  "fecha": "2026-12-03",
  "novedades": [
-  "Google Drive y YouTube se conectan en un clic: pulsas «Conectar», eliges tu cuenta de Google y das permiso. Ya no hace falta crear ninguna app ni poner claves.",
-  "En Ajustes → Redes sociales ya no se muestran claves para Google; TikTok y Facebook/Instagram llegarán igual de fácil más adelante."
+  "🎥 Cámara automática en «Pantalla completa»: el recorte salta a la persona que está hablando, con cortes secos como en la tele, y ya no se queda enfocando el vacío cuando alguien se sale del cuadro.",
+  "Se puede apagar en el editor → «Zonas de recorte» → «Cámara automática (sigue a quien habla)».",
+  "La primera vez que exporta cada clip tarda unos 30 segundos más (analiza las caras); después queda guardado."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.5.zip",
-  "sha256": "0fee698c4cdf78727e673cf8691697d1c8ff4c89c83c7887b57aea4741d0b8d3",
-  "tamano": 382258
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.6.zip",
+  "sha256": "82c1c54c0b2e5e704db0d1450a4c6e77e453162eedabc15fffdc15a2ef77eed1",
+  "tamano": 592024
  },
- "firma": "4mMzmxz7b6gzCC77VRVdXBpTMl392XCRFCNqxmygjSmHbG4K/XD9HPivXTgloWJziPeUR+v/xuj3kSWfpj8EAg=="
+ "firma": "Vwc7PSD558+rNaxFi3WuDII0M6LvlKg+wbwslRkceHb1xNRKwlussYOVbV7woOSydGZMsykwJoGhAC3bDiUwDQ=="
 }
