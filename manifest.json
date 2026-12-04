@@ -1,16 +1,16 @@
 {
- "version": "1.2.6",
- "fecha": "2026-12-03",
+ "version": "1.2.7",
+ "fecha": "2026-12-04",
  "novedades": [
-  "🎥 Cámara automática en «Pantalla completa»: el recorte salta a la persona que está hablando, con cortes secos como en la tele, y ya no se queda enfocando el vacío cuando alguien se sale del cuadro.",
-  "Se puede apagar en el editor → «Zonas de recorte» → «Cámara automática (sigue a quien habla)».",
-  "La primera vez que exporta cada clip tarda unos 30 segundos más (analiza las caras); después queda guardado."
+  "Los clips ahora salen sin el título arriba del video, solo con los subtítulos.",
+  "Si quieres el título, actívalo cuando quieras en ⚙️ Ajustes → «Cómo salen los clips nuevos» → «Poner el título arriba del video».",
+  "En el editor, «✍️ Textos del video» tiene una casilla para poner o quitar el título solo en ese clip."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.6.zip",
-  "sha256": "82c1c54c0b2e5e704db0d1450a4c6e77e453162eedabc15fffdc15a2ef77eed1",
-  "tamano": 592024
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.2.7.zip",
+  "sha256": "86a44a37a6840406931cec22b4faa824fae8b34580757bc6eb612df9dd9787b8",
+  "tamano": 592641
  },
- "firma": "Vwc7PSD558+rNaxFi3WuDII0M6LvlKg+wbwslRkceHb1xNRKwlussYOVbV7woOSydGZMsykwJoGhAC3bDiUwDQ=="
+ "firma": "RaLeA367DCcYxk0zO1HqgvQ0vdSZUNAVCEUWUVtwy2BrqWeK6EDBTkrmt91cXWbUTQGr4GcvINSggytMVhcpDw=="
 }
