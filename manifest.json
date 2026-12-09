@@ -1,18 +1,18 @@
 {
- "version": "1.3.1",
- "fecha": "2026-12-05",
+ "version": "1.4.0",
+ "fecha": "2026-12-09",
  "novedades": [
-  "📐 Formatos nuevos: además del vertical 9:16, cada clip puede salir en cuadrado 1:1 (Instagram/Facebook) y horizontal 16:9 (YouTube). Márcalos en «Crear clips» → «Formatos»; puedes elegir los dos a la vez.",
-  "⬇ Al abrir un clip tienes botones para crear y bajar su versión 1:1 o 16:9 cuando quieras; se descarga sola al terminar.",
-  "▶ En «Mis clips», al pasar el ratón por un clip se reproduce sin sonido para verlo de un vistazo.",
-  "⌨️ En «En vivo»: teclas 1 a 5 para sacar un clip de los últimos 15, 30, 60, 90 o 120 segundos, y M para marcar el inicio y cortar.",
-  "🔔 Cuando un clip del live queda listo suena un aviso y, si estás en otra ventana, te llega una notificación de Windows."
+  "✨ IA de títulos: Claude lee lo que se dice en cada clip y escribe el título, la descripción y los hashtags, en vez de copiar una frase suelta.",
+  "Se activa en ⚙️ Ajustes → «IA de títulos»: pega tu clave de Claude (console.anthropic.com → API Keys) y pulsa «Probar». Cuesta unos 1–2 céntimos de dólar por clip.",
+  "Puedes decirle cómo escribir (por ejemplo «en dominicano, con humor, sin groserías»).",
+  "En el editor, «📣 Textos para publicar» tiene el botón «✨ Otros textos con IA» para pedir textos nuevos de un clip.",
+  "Sin clave o sin internet todo sigue igual: los clips salen con los textos automáticos de siempre."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.3.1.zip",
-  "sha256": "d4415574e1205f0d53eceb21c2b0e2a332b86bb8fbc8b1bfe5d49aae3d503e90",
-  "tamano": 614872
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.4.0.zip",
+  "sha256": "425963af8140375b3161b895ae27c6f22c6f79696378f289ce40d7bcd241f970",
+  "tamano": 622067
  },
- "firma": "+Lhzu7nOZ9k9SArx6T6wmymB8tzBqJ8jZcDc2O8Kq/MtKc38iT6hNHcWXCUuFAIZOrtkvthCVtclAiVy3QizCA=="
+ "firma": "yZc1JlNz35IZO10UmIpxKXv9Lz/V0YttlrLdKRStHcCteoB/XuhBVQZ48GqchxD6FD51yVUPbtJPcO66mmV2Dw=="
 }
