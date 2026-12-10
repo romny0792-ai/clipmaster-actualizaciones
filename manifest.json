@@ -1,18 +1,18 @@
 {
- "version": "1.4.0",
+ "version": "1.5.0",
  "fecha": "2026-12-09",
  "novedades": [
-  "✨ IA de títulos: Claude lee lo que se dice en cada clip y escribe el título, la descripción y los hashtags, en vez de copiar una frase suelta.",
-  "Se activa en ⚙️ Ajustes → «IA de títulos»: pega tu clave de Claude (console.anthropic.com → API Keys) y pulsa «Probar». Cuesta unos 1–2 céntimos de dólar por clip.",
-  "Puedes decirle cómo escribir (por ejemplo «en dominicano, con humor, sin groserías»).",
-  "En el editor, «📣 Textos para publicar» tiene el botón «✨ Otros textos con IA» para pedir textos nuevos de un clip.",
-  "Sin clave o sin internet todo sigue igual: los clips salen con los textos automáticos de siempre."
+  "🤖 IA en la puntuación: Claude lee cada momento candidato y le pone una nota de 0 a 100 según cuánto engancharía a alguien que no vio el live. Gritar o subir el volumen no basta: tiene que pasar algo.",
+  "La nota se mezcla con las señales de siempre (volumen, risas, chat). Así Claude puede rescatar un momento gracioso pero tranquilo y descartar uno ruidoso sin nada dentro.",
+  "En ⚙️ Ajustes → «IA de títulos» hay una casilla para activarlo y una barra para decidir cuánto cuenta la nota de Claude (de «solo señales» a «solo Claude»).",
+  "Cada clip muestra el motivo de Claude («🤖 IA 90/100: …») y, en el desglose, la nota de las señales y la de Claude por separado.",
+  "Es la misma llamada que escribe los títulos. Revisa como mucho 12 momentos cada vez y cuesta unos 1–2 céntimos de dólar por momento revisado. Sin clave o sin internet decide solo con las señales, como antes."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.4.0.zip",
-  "sha256": "425963af8140375b3161b895ae27c6f22c6f79696378f289ce40d7bcd241f970",
-  "tamano": 622067
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.5.0.zip",
+  "sha256": "0ba7dab8e29debeaaa245ec3744ecad4f9c080d5c0059dc50906d548e28af4b0",
+  "tamano": 624535
  },
- "firma": "yZc1JlNz35IZO10UmIpxKXv9Lz/V0YttlrLdKRStHcCteoB/XuhBVQZ48GqchxD6FD51yVUPbtJPcO66mmV2Dw=="
+ "firma": "ASQxW4U6dxi4196UYxeEtxbHIk74JHARR/nAt22O3jy6plmK40rLrlq7zdQknAa79JQj3C8jqsJXGFWXigRbAg=="
 }
