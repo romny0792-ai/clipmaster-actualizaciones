@@ -1,17 +1,16 @@
 {
- "version": "1.6.0",
- "fecha": "2026-12-09",
+ "version": "1.7.0",
+ "fecha": "2026-12-10",
  "novedades": [
-  "🧠 La app aprende de ti: cada clip que apruebas o descartas le enseña qué te gusta. Si lo que apruebas suele tener más risas (o más gritos, o más chat…), eso pasa a contar más al elegir los momentos.",
-  "Empieza a ajustar cuando has aprobado al menos 3 clips y descartado otros 3. Con pocos clips cambia poco, y cuantos más revises, más se ajusta. Los clips manuales no cuentan.",
-  "Si usas Claude, también ve algunos de tus aprobados y descartados (de ese canal primero) para poner la nota y escribir los textos a tu gusto.",
-  "En ⚙️ Ajustes → «🧠 Aprender de tus aprobaciones» ves lo que ha aprendido (por ejemplo «⬆️ risas cuenta más») y puedes apagarlo."
+  "✂️ Recorte libre en todas las plantillas: en el editor, dentro de «Zonas de recorte», marca «Recorte libre» y estira el recuadro Principal a la forma que quieras (ancho y alto por separado).",
+  "El trozo que elijas sale entero en el video, sin cortes, y lo que sobra de la caja se rellena con esa misma imagen desenfocada.",
+  "Mientras el recorte libre está marcado, la cámara automática se apaga. Al quitar la casilla, el recuadro vuelve a la forma de la plantilla."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.6.0.zip",
-  "sha256": "f85e2dcef46561d379a1afce59d3c36025167a4cc881ef39d85326f3a33c9242",
-  "tamano": 630534
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.7.0.zip",
+  "sha256": "03b7d794effb20f81de3d691be99e24922d91de8b4a946b355dbc7bf00879772",
+  "tamano": 631582
  },
- "firma": "Q226hChgjjv5Lnzj5VLqLZC3oH1sCTtFo7j3cwo5J1MQ2VRcr9uvoPSDgK66/HMoDZzlmxJNCLrDGShBflyRCg=="
+ "firma": "tg+uLMWi2qodLg6lhWUe3Vwi3DFazTCBrXrmp2tRkZrH1YG0lLvWUOK3OpBaJVj4h9Zvx1omdRCkWvcZCR/KCw=="
 }
