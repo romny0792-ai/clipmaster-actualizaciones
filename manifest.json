@@ -1,17 +1,17 @@
 {
- "version": "1.5.1",
+ "version": "1.6.0",
  "fecha": "2026-12-09",
  "novedades": [
-  "🛡️ Más aguante en lives largos: si un trozo del live da error (audio dañado, un clip que no se pudo crear…), se salta y el seguimiento continúa, en vez de pararse entero.",
-  "🔁 Vigilante: si la app se cierra de golpe, se vuelve a abrir sola a los pocos segundos y retoma los lives que estaba siguiendo. Si se cae demasiadas veces seguidas, deja de intentarlo y te avisa.",
-  "El vigilante empieza a funcionar la próxima vez que abras ClipMaster después de actualizar.",
-  "Por dentro: las librerías quedan en versiones probadas para que una actualización ajena no rompa la app."
+  "🧠 La app aprende de ti: cada clip que apruebas o descartas le enseña qué te gusta. Si lo que apruebas suele tener más risas (o más gritos, o más chat…), eso pasa a contar más al elegir los momentos.",
+  "Empieza a ajustar cuando has aprobado al menos 3 clips y descartado otros 3. Con pocos clips cambia poco, y cuantos más revises, más se ajusta. Los clips manuales no cuentan.",
+  "Si usas Claude, también ve algunos de tus aprobados y descartados (de ese canal primero) para poner la nota y escribir los textos a tu gusto.",
+  "En ⚙️ Ajustes → «🧠 Aprender de tus aprobaciones» ves lo que ha aprendido (por ejemplo «⬆️ risas cuenta más») y puedes apagarlo."
  ],
  "minima": "1.0.0",
  "paquete": {
-  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.5.1.zip",
-  "sha256": "069b3b6e65b1663bb126cf7d00cf408409200540752f44c1b0e06c0138deb3a8",
-  "tamano": 626477
+  "url": "https://romny0792-ai.github.io/clipmaster-actualizaciones/clipmaster-1.6.0.zip",
+  "sha256": "f85e2dcef46561d379a1afce59d3c36025167a4cc881ef39d85326f3a33c9242",
+  "tamano": 630534
  },
- "firma": "dtdkkY0yX8awr1JueLBXU7TuFHdA45r/veKPMMBA8RSrQsHMv2b675pW8QcrUx4jvQ7R4KJjg3Sa43PX8k/kBA=="
+ "firma": "Q226hChgjjv5Lnzj5VLqLZC3oH1sCTtFo7j3cwo5J1MQ2VRcr9uvoPSDgK66/HMoDZzlmxJNCLrDGShBflyRCg=="
 }
